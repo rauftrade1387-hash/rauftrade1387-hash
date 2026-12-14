@@ -25,6 +25,12 @@
 
 → **[Open the library](https://rauftrade1387-hash.github.io/makhzan/)** · [Source](https://github.com/rauftrade1387-hash/makhzan)
 
+[![دانشگاه شخصی](https://img.shields.io/badge/%F0%9F%8E%93%20%DA%A9%D8%AA%D8%A7%D8%A8%D8%AE%D8%A7%D9%86%D9%87-Personal%20University-5ec8b4?style=for-the-badge)](https://github.com/rauftrade1387-hash/PersonalUniversity-1.3.1/releases/latest)
+
+**دانشگاه شخصی (Personal University)** — an offline personal-university app: 101 courses across Law, Political Science, IT & National Security and Cybersecurity, with a local AI tutor. Ships as an Android APK (bundled CPython + llama.cpp), a Windows package and a lightweight PWA.
+
+→ **[Download the latest release](https://github.com/rauftrade1387-hash/PersonalUniversity-1.3.1/releases/latest)** · [Source](https://github.com/rauftrade1387-hash/PersonalUniversity-1.3.1)
+
 ---
 
 ### 🛠 Tech & skills
