@@ -17,6 +17,16 @@
 
 ---
 
+### 📚 Featured project
+
+[![مخزن](https://img.shields.io/badge/%F0%9F%93%9A%20%D9%85%D8%AE%D8%B2%D9%86-Makhzan%20Library-e8b45a?style=for-the-badge)](https://rauftrade1387-hash.github.io/makhzan/)
+
+**مخزن (Makhzan)** — a Persian digital library for **IT & National Security**: 15 fully bundled PDFs (NIST 800-53/800-86/800-41/800-123, ENISA, NCSC, CyBOK, official Majlis research reports, OpenStax & Dordal open textbooks), a 422-term bilingual glossary with tap-to-translate, guided study paths, and offline PWA support.
+
+→ **[Open the library](https://rauftrade1387-hash.github.io/makhzan/)** · [Source](https://github.com/rauftrade1387-hash/makhzan)
+
+---
+
 ### 🛠 Tech & skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
